@@ -1,0 +1,1310 @@
+{
+ "date": "2026-12-08",
+ "seed": 20261208,
+ "shorts": [
+  {
+   "id": "S1",
+   "title": "Tiny vs the Glass Bridge #Shorts",
+   "theme": "neon",
+   "hud": {
+    "label": "STAGE 21",
+    "sub": "/30"
+   },
+   "obstacles": [
+    {
+     "type": "glass",
+     "rows": 4,
+     "fail": true
+    },
+    {
+     "type": "pad"
+    }
+   ],
+   "captions": [
+    {
+     "at": 0,
+     "text": "ONLY 1% PICK\nTHE RIGHT GLASS",
+     "style": "gold",
+     "until": "choice0"
+    },
+    {
+     "at": "choice0",
+     "text": "LEFT or RIGHT?",
+     "dur": 0.9
+    },
+    {
+     "at": "fail0",
+     "text": "WRONG ONE!!",
+     "style": "red",
+     "dur": 1.5
+    },
+    {
+     "at": "fail0+1.6",
+     "text": "now I know...",
+     "dur": 2
+    },
+    {
+     "at": "finish",
+     "text": "WOULD YOU\nPICK RIGHT?",
+     "style": "gold",
+     "dur": 6
+    }
+   ],
+   "tags": [
+    "obby",
+    "glass bridge",
+    "shorts",
+    "obby game"
+   ],
+   "description": "Would you have picked the right glass? \ud83e\udd14 #obby #glassbridge #shorts",
+   "publishAt": "2026-12-08T08:30:00"
+  },
+  {
+   "id": "S2",
+   "title": "Tiny was SO close... #Shorts",
+   "theme": "lava",
+   "hud": {
+    "label": "STAGE 29",
+    "sub": "/30"
+   },
+   "finish": false,
+   "obstacles": [
+    {
+     "type": "gap"
+    },
+    {
+     "type": "spinner"
+    },
+    {
+     "type": "beam",
+     "nearMiss": true
+    },
+    {
+     "type": "vanish",
+     "fail": "final"
+    }
+   ],
+   "captions": [
+    {
+     "at": 0,
+     "text": "LAST STAGE.\nNO CHECKPOINTS.",
+     "style": "gold",
+     "until": "o1"
+    },
+    {
+     "at": "o2+2",
+     "text": "SO CLOSE...",
+     "style": "red",
+     "dur": 1.4
+    },
+    {
+     "at": "o3",
+     "text": "ALMOST THERE",
+     "style": "green",
+     "until": "fail0"
+    },
+    {
+     "at": "fail0",
+     "text": "NOOOOO",
+     "style": "red",
+     "dur": 1.6
+    },
+    {
+     "at": "fail0+1.6",
+     "text": "back to\nstage 1...",
+     "dur": 4
+    }
+   ],
+   "tags": [
+    "obby",
+    "obby fail",
+    "lava",
+    "shorts"
+   ],
+   "description": "Stage 29 of 30... and the tiles disappeared \ud83d\ude2d #obby #fail #shorts",
+   "publishAt": "2026-12-08T11:30:00"
+  },
+  {
+   "id": "S3",
+   "title": "Tiny rides the sled #Shorts",
+   "theme": "xmas",
+   "hud": {
+    "label": "STAGE 6",
+    "sub": "/12"
+   },
+   "obstacles": [
+    {
+     "type": "gap"
+    },
+    {
+     "type": "ferry",
+     "fail": true
+    },
+    {
+     "type": "stairs"
+    }
+   ],
+   "captions": [
+    {
+     "at": 0,
+     "text": "WAIT FOR\nTHE SLED...",
+     "style": "cyan",
+     "until": "fail0"
+    },
+    {
+     "at": "fail0",
+     "text": "TOO EARLY!",
+     "style": "red",
+     "dur": 1.5
+    },
+    {
+     "at": "fail0+2",
+     "text": "patience this time",
+     "dur": 2.5
+    },
+    {
+     "at": "finish",
+     "text": "STAGE 6\nCLEAR!",
+     "style": "gold",
+     "dur": 6
+    }
+   ],
+   "tags": [
+    "christmas obby",
+    "obby",
+    "shorts",
+    "winter"
+   ],
+   "description": "Patience wins \u2744\ufe0f #obby #christmas #shorts",
+   "publishAt": "2026-12-08T14:30:00"
+  },
+  {
+   "id": "S4",
+   "title": "Tiny's rage stage: vanishing tiles #Shorts",
+   "theme": "candy",
+   "hud": {
+    "label": "STAGE 14",
+    "sub": "/30"
+   },
+   "obstacles": [
+    {
+     "type": "vanish",
+     "count": 5,
+     "fail": 2
+    },
+    {
+     "type": "gap"
+    }
+   ],
+   "captions": [
+    {
+     "at": 0,
+     "text": "THE TILES\nDISAPPEAR!",
+     "style": "gold",
+     "until": "fail0"
+    },
+    {
+     "at": "fail0",
+     "text": "NO!",
+     "style": "red",
+     "dur": 1.2
+    },
+    {
+     "at": "fail1",
+     "text": "AGAIN?!",
+     "style": "red",
+     "dur": 1.2
+    },
+    {
+     "at": "fail1+1.6",
+     "text": "third try...",
+     "dur": 2.5
+    },
+    {
+     "at": "finish",
+     "text": "FINALLY!",
+     "style": "green",
+     "dur": 6
+    }
+   ],
+   "tags": [
+    "obby",
+    "candy obby",
+    "shorts",
+    "rage"
+   ],
+   "description": "Third time lucky \ud83c\udf6d How many tries would you need? #obby #shorts",
+   "publishAt": "2026-12-08T17:30:00"
+  },
+  {
+   "id": "S5",
+   "title": "Tiny's biggest jump in space #Shorts",
+   "theme": "space",
+   "hud": {
+    "label": "STAGE 30",
+    "sub": "/30"
+   },
+   "obstacles": [
+    {
+     "type": "gap"
+    },
+    {
+     "type": "stairs"
+    },
+    {
+     "type": "pad"
+    },
+    {
+     "type": "pad"
+    }
+   ],
+   "captions": [
+    {
+     "at": 0,
+     "text": "FINAL STAGE\nIN SPACE",
+     "style": "gold",
+     "until": "o2"
+    },
+    {
+     "at": "o2",
+     "text": "JUMP PAD!",
+     "style": "green",
+     "dur": 1.6
+    },
+    {
+     "at": "o3",
+     "text": "DOUBLE JUMP PAD!!",
+     "style": "cyan",
+     "dur": 1.8
+    },
+    {
+     "at": "finish",
+     "text": "30/30\nCOMPLETE!",
+     "style": "gold",
+     "dur": 6
+    }
+   ],
+   "tags": [
+    "obby",
+    "space obby",
+    "shorts",
+    "jump pad"
+   ],
+   "description": "Stage 30 of 30 \ud83d\ude80 #obby #space #shorts",
+   "publishAt": "2026-12-08T20:30:00"
+  }
+ ],
+ "long": [
+  {
+   "id": "L1",
+   "title": "Tiny's Obby Difficulty Chart: EASY to IMPOSSIBLE",
+   "hook": [
+    "Fourteen stages. From easy... to impossible.",
+    "Stage thirteen almost broke me. Can I beat them all?"
+   ],
+   "stages": [
+    {
+     "theme": "candy",
+     "obstacles": [
+      {
+       "type": "gap"
+      },
+      {
+       "type": "gap"
+      },
+      {
+       "type": "stairs"
+      },
+      {
+       "type": "gap"
+      }
+     ],
+     "narration": [
+      "Stage one! This is the easy part.",
+      "Just hop, hop, and hop.",
+      "Too easy! Next!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 1\nEASY",
+       "style": "green",
+       "dur": 1.8
+      }
+     ],
+     "chapter": "Stage 1 (Easy)",
+     "fill": 7,
+     "level": 1
+    },
+    {
+     "theme": "candy",
+     "obstacles": [
+      {
+       "type": "gap"
+      },
+      {
+       "type": "beam"
+      },
+      {
+       "type": "gap"
+      },
+      {
+       "type": "checkpoint"
+      }
+     ],
+     "narration": [
+      "Stage two. A skinny beam.",
+      "Walk slow... walk slow...",
+      "Checkpoint! Nice."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 2\nEASY",
+       "style": "green",
+       "dur": 1.8
+      }
+     ],
+     "chapter": "Stage 2 (Easy)",
+     "fill": 7,
+     "level": 1
+    },
+    {
+     "theme": "candy",
+     "obstacles": [
+      {
+       "type": "stairs"
+      },
+      {
+       "type": "gap",
+       "wide": true
+      },
+      {
+       "type": "pad"
+      }
+     ],
+     "narration": [
+      "Stage three has a jump pad!",
+      {
+       "at": "o2",
+       "text": "Boing! Look at that jump!"
+      },
+      "Easy section done!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 3\nEASY",
+       "style": "green",
+       "dur": 1.8
+      }
+     ],
+     "chapter": "Stage 3 (Easy)",
+     "fill": 7,
+     "level": 1
+    },
+    {
+     "theme": "ice",
+     "obstacles": [
+      {
+       "type": "gap"
+      },
+      {
+       "type": "vanish"
+      },
+      {
+       "type": "gap"
+      },
+      {
+       "type": "stairs"
+      }
+     ],
+     "narration": [
+      "Now it gets harder. Welcome to medium!",
+      {
+       "at": "o1",
+       "text": "These tiles disappear. Do not stop!"
+      },
+      "Phew. Made it."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 4\nMEDIUM",
+       "style": "cyan",
+       "dur": 1.8
+      }
+     ],
+     "chapter": "Stage 4 (Medium)",
+     "fill": 7,
+     "level": 2
+    },
+    {
+     "theme": "ice",
+     "obstacles": [
+      {
+       "type": "spinner"
+      },
+      {
+       "type": "gap"
+      },
+      {
+       "type": "beam",
+       "nearMiss": true
+      }
+     ],
+     "narration": [
+      "Stage five. A spinning bar!",
+      {
+       "at": "o0+2",
+       "text": "Wait for it... jump!"
+      },
+      {
+       "at": "o2+2",
+       "text": "Whoa whoa whoa! That was close!"
+      }
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 5\nMEDIUM",
+       "style": "cyan",
+       "dur": 1.8
+      },
+      {
+       "at": "o2+2.2",
+       "text": "SO CLOSE",
+       "style": "red",
+       "dur": 1.4
+      }
+     ],
+     "chapter": "Stage 5 (Medium)",
+     "fill": 7,
+     "level": 2
+    },
+    {
+     "theme": "ice",
+     "obstacles": [
+      {
+       "type": "gap"
+      },
+      {
+       "type": "glass"
+      },
+      {
+       "type": "checkpoint"
+      }
+     ],
+     "narration": [
+      "The glass bridge! Some panels break.",
+      {
+       "at": "choice1",
+       "text": "Left or right? I pick... this one!"
+      },
+      "Lucky guess! Checkpoint!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 6\nMEDIUM",
+       "style": "cyan",
+       "dur": 1.8
+      },
+      {
+       "at": "choice1",
+       "text": "LEFT or RIGHT?",
+       "dur": 1.0
+      }
+     ],
+     "chapter": "Stage 6 (Medium)",
+     "fill": 7,
+     "level": 2
+    },
+    {
+     "theme": "lava",
+     "obstacles": [
+      {
+       "type": "gap",
+       "fail": true
+      },
+      {
+       "type": "ferry"
+      },
+      {
+       "type": "gap"
+      }
+     ],
+     "narration": [
+      "Hard mode. Lava everywhere.",
+      {
+       "at": "fail0-0.4",
+       "text": "Nooo! Too short!"
+      },
+      "Okay, ride the moving platform...",
+      "And off! Stage seven done."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 7\nHARD",
+       "style": "gold",
+       "dur": 1.8
+      },
+      {
+       "at": "fail0",
+       "text": "NOOO-",
+       "style": "red",
+       "dur": 1.3
+      }
+     ],
+     "chapter": "Stage 7 (Hard)",
+     "fill": 7,
+     "level": 3
+    },
+    {
+     "theme": "lava",
+     "obstacles": [
+      {
+       "type": "spinner",
+       "fail": true
+      },
+      {
+       "type": "vanish"
+      },
+      {
+       "type": "gap"
+      }
+     ],
+     "narration": [
+      "Another spinner. I got this.",
+      {
+       "at": "fail0-0.3",
+       "text": "Ow! It hit me!"
+      },
+      "Timing. It is all about timing.",
+      "Yes! Got it."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 8\nHARD",
+       "style": "gold",
+       "dur": 1.8
+      },
+      {
+       "at": "fail0",
+       "text": "BONK!",
+       "style": "red",
+       "dur": 1.3
+      }
+     ],
+     "chapter": "Stage 8 (Hard)",
+     "fill": 7,
+     "level": 3
+    },
+    {
+     "theme": "lava",
+     "obstacles": [
+      {
+       "type": "stairs",
+       "nearMiss": true
+      },
+      {
+       "type": "pad"
+      },
+      {
+       "type": "beam"
+      },
+      {
+       "type": "checkpoint"
+      }
+     ],
+     "narration": [
+      "Stage nine. Tiny stairs.",
+      {
+       "at": "o0+3",
+       "text": "Careful... careful..."
+      },
+      "Big jump pad! Then the beam.",
+      "Checkpoint! Halfway through hard!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 9\nHARD",
+       "style": "gold",
+       "dur": 1.8
+      }
+     ],
+     "chapter": "Stage 9 (Hard)",
+     "fill": 7,
+     "level": 3
+    },
+    {
+     "theme": "neon",
+     "obstacles": [
+      {
+       "type": "glass",
+       "fail": true
+      },
+      {
+       "type": "ferry"
+      }
+     ],
+     "narration": [
+      "Insane mode. Neon lights and no floor.",
+      {
+       "at": "fail0-0.4",
+       "text": "Wrong glass! Nooo!"
+      },
+      "Now I know the right side.",
+      "Ride it... and jump!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 10\nINSANE",
+       "style": "red",
+       "dur": 1.8
+      },
+      {
+       "at": "choice0",
+       "text": "LEFT or RIGHT?",
+       "dur": 0.9
+      },
+      {
+       "at": "fail0",
+       "text": "WRONG ONE!",
+       "style": "red",
+       "dur": 1.4
+      }
+     ],
+     "chapter": "Stage 10 (Insane)",
+     "fill": 7,
+     "level": 4
+    },
+    {
+     "theme": "neon",
+     "obstacles": [
+      {
+       "type": "vanish",
+       "fail": true
+      },
+      {
+       "type": "spinner"
+      },
+      {
+       "type": "gap",
+       "wide": true
+      }
+     ],
+     "narration": [
+      "Disappearing tiles again. Faster this time.",
+      {
+       "at": "fail0-0.3",
+       "text": "I stopped! Never stop!"
+      },
+      "Go go go!",
+      "Insane stage eleven, cleared!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 11\nINSANE",
+       "style": "red",
+       "dur": 1.8
+      },
+      {
+       "at": "fail0",
+       "text": "TOO SLOW!",
+       "style": "red",
+       "dur": 1.3
+      }
+     ],
+     "chapter": "Stage 11 (Insane)",
+     "fill": 7,
+     "level": 4
+    },
+    {
+     "theme": "neon",
+     "obstacles": [
+      {
+       "type": "beam",
+       "nearMiss": true
+      },
+      {
+       "type": "stairs"
+      },
+      {
+       "type": "pad"
+      },
+      {
+       "type": "checkpoint"
+      }
+     ],
+     "narration": [
+      "Stage twelve. The longest beam yet.",
+      {
+       "at": "o0+3",
+       "text": "Do not look down!"
+      },
+      "Up the stairs, onto the pad!",
+      "Last checkpoint before impossible."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 12\nINSANE",
+       "style": "red",
+       "dur": 1.8
+      }
+     ],
+     "chapter": "Stage 12 (Insane)",
+     "fill": 7,
+     "level": 4
+    },
+    {
+     "theme": "space",
+     "obstacles": [
+      {
+       "type": "spinner",
+       "fail": 2
+      },
+      {
+       "type": "glass"
+      },
+      {
+       "type": "gap",
+       "wide": true
+      }
+     ],
+     "narration": [
+      "Impossible mode. We are in space now.",
+      {
+       "at": "fail0-0.3",
+       "text": "No!"
+      },
+      {
+       "at": "fail1-0.3",
+       "text": "Not again!"
+      },
+      "Third try... yes!",
+      "This stage almost broke me."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 13\nIMPOSSIBLE",
+       "style": "red",
+       "dur": 1.8
+      },
+      {
+       "at": "fail0",
+       "text": "NOOO-",
+       "style": "red",
+       "dur": 1.2
+      },
+      {
+       "at": "fail1",
+       "text": "AGAIN?!",
+       "style": "red",
+       "dur": 1.2
+      }
+     ],
+     "chapter": "Stage 13 (Impossible)",
+     "fill": 7,
+     "level": 5
+    },
+    {
+     "theme": "space",
+     "obstacles": [
+      {
+       "type": "ferry"
+      },
+      {
+       "type": "vanish"
+      },
+      {
+       "type": "pad"
+      },
+      {
+       "type": "beam"
+      }
+     ],
+     "narration": [
+      "Final stage. Everything at once.",
+      "Ferry, then disappearing tiles...",
+      "Jump pad... and the last beam!",
+      {
+       "at": "finish",
+       "text": "I did it! All fourteen stages!"
+      },
+      "Which stage was the hardest? See you tomorrow!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 14\nIMPOSSIBLE",
+       "style": "red",
+       "dur": 1.8
+      },
+      {
+       "at": "finish",
+       "text": "ALL 14\nCLEARED!",
+       "style": "gold",
+       "dur": 6
+      }
+     ],
+     "chapter": "Stage 14 (Impossible)",
+     "fill": 7,
+     "level": 5
+    }
+   ],
+   "thumb": {
+    "stage": 12,
+    "text": "IMPOSSIBLE\nSTAGE?!",
+    "accent": "#ff4f4f"
+   },
+   "tags": [
+    "obby",
+    "difficulty chart",
+    "obby game",
+    "parkour",
+    "easy to impossible",
+    "blocky game",
+    "kids games",
+    "platformer",
+    "TinyBlockWorld"
+   ],
+   "description": "Can Tiny beat all 14 stages, from EASY to IMPOSSIBLE? Lava, spinning bars, disappearing tiles, the glass bridge and a space level at the end.\n\nWhich stage was the hardest for you?\n\n{CHAPTERS}\n\nNew obby videos every day on TinyBlockWorld!\n\n#obby #difficultychart #parkour",
+   "publishAt": "2026-12-08T16:00:00"
+  },
+  {
+   "id": "L2",
+   "title": "Can Tiny Escape the Frozen Christmas Obby?",
+   "hook": [
+    "It is snowing, the water is freezing, and there are twelve stages between me and Christmas.",
+    "Let us escape!"
+   ],
+   "theme": "xmas",
+   "stages": [
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "gap"
+      },
+      {
+       "type": "gap"
+      },
+      {
+       "type": "stairs"
+      }
+     ],
+     "narration": [
+      "Welcome to the frozen Christmas obby!",
+      "Snow everywhere. Brr!",
+      "Up the icy stairs!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 1",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 1",
+     "fill": 9,
+     "level": 1
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "beam"
+      },
+      {
+       "type": "gap"
+      },
+      {
+       "type": "checkpoint"
+      }
+     ],
+     "narration": [
+      "A beam over freezing water.",
+      "If I fall in, that is going to be cold.",
+      "Checkpoint! Warm and safe."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 2",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 2",
+     "fill": 9,
+     "level": 1
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "gap",
+       "fail": true
+      },
+      {
+       "type": "pad"
+      }
+     ],
+     "narration": [
+      "Stage three. A long gap.",
+      {
+       "at": "fail0-0.4",
+       "text": "Splash! Freezing!"
+      },
+      "Run faster this time... and boing!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 3",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 3",
+     "fill": 9,
+     "level": 1
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "vanish"
+      },
+      {
+       "type": "spinner"
+      }
+     ],
+     "narration": [
+      "Melting ice tiles! Keep moving!",
+      {
+       "at": "o1",
+       "text": "A candy cane spinner. Hop over it!"
+      },
+      "Perfect hop!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 4",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 4",
+     "fill": 9,
+     "level": 2
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "glass",
+       "fail": true
+      },
+      {
+       "type": "gap"
+      }
+     ],
+     "narration": [
+      "Frozen glass bridge. Some panels crack.",
+      {
+       "at": "fail0-0.4",
+       "text": "It cracked! Nooo!"
+      },
+      "Other side this time.",
+      "Made it across!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 5",
+       "style": "cyan",
+       "dur": 1.5
+      },
+      {
+       "at": "choice0",
+       "text": "LEFT or RIGHT?",
+       "dur": 0.9
+      },
+      {
+       "at": "fail0",
+       "text": "CRACK!",
+       "style": "red",
+       "dur": 1.2
+      }
+     ],
+     "chapter": "Stage 5",
+     "fill": 9,
+     "level": 2
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "ferry"
+      },
+      {
+       "type": "checkpoint"
+      }
+     ],
+     "narration": [
+      "A sled platform! Hop on.",
+      "Riding across the frozen lake...",
+      "Checkpoint. Halfway there!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 6",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 6",
+     "fill": 9,
+     "level": 2
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "stairs",
+       "nearMiss": true
+      },
+      {
+       "type": "gap",
+       "wide": true
+      }
+     ],
+     "narration": [
+      "Stage seven. Tall snowy stairs.",
+      {
+       "at": "o0+3",
+       "text": "Slippery! Whoa!"
+      },
+      "Saved it! Big jump!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 7",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 7",
+     "fill": 9,
+     "level": 3
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "spinner",
+       "fail": true
+      },
+      {
+       "type": "beam"
+      }
+     ],
+     "narration": [
+      "Two spinners in a row? No, just one big one.",
+      {
+       "at": "fail0-0.3",
+       "text": "Bonk! Into the water!"
+      },
+      "Again. Watch the stripes.",
+      "Got it! Now the beam."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 8",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 8",
+     "fill": 9,
+     "level": 3
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "vanish",
+       "fail": true
+      },
+      {
+       "type": "pad"
+      },
+      {
+       "type": "checkpoint"
+      }
+     ],
+     "narration": [
+      "The tiles melt even faster now.",
+      {
+       "at": "fail0-0.3",
+       "text": "Too slow!"
+      },
+      "No stopping this time!",
+      "Jump pad! And checkpoint!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 9",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 9",
+     "fill": 9,
+     "level": 3
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "glass"
+      },
+      {
+       "type": "ferry"
+      },
+      {
+       "type": "gap"
+      }
+     ],
+     "narration": [
+      "Stage ten. Glass bridge again.",
+      {
+       "at": "choice0",
+       "text": "I trust this side..."
+      },
+      "Yes! Now ride the sled."
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 10",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 10",
+     "fill": 9,
+     "level": 4
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "beam",
+       "nearMiss": true
+      },
+      {
+       "type": "spinner"
+      },
+      {
+       "type": "stairs"
+      }
+     ],
+     "narration": [
+      "Second to last. Everything is icy.",
+      {
+       "at": "o0+3",
+       "text": "Do not slip, do not slip!"
+      },
+      "Over the spinner, up the stairs!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 11",
+       "style": "cyan",
+       "dur": 1.5
+      }
+     ],
+     "chapter": "Stage 11",
+     "fill": 9,
+     "level": 4
+    },
+    {
+     "theme": "xmas",
+     "obstacles": [
+      {
+       "type": "pad"
+      },
+      {
+       "type": "vanish"
+      },
+      {
+       "type": "gap",
+       "wide": true
+      }
+     ],
+     "narration": [
+      "Final stage! The finish is right there.",
+      "Boing! Melting tiles... last jump!",
+      {
+       "at": "finish",
+       "text": "I escaped the frozen Christmas obby!"
+      },
+      "Merry Christmas! See you tomorrow!"
+     ],
+     "captions": [
+      {
+       "at": 0,
+       "text": "STAGE 12",
+       "style": "cyan",
+       "dur": 1.5
+      },
+      {
+       "at": "finish",
+       "text": "ESCAPED!",
+       "style": "gold",
+       "dur": 6
+      }
+     ],
+     "chapter": "Stage 12",
+     "fill": 9,
+     "level": 5
+    }
+   ],
+   "thumb": {
+    "stage": 4,
+    "text": "FROZEN\nOBBY!",
+    "accent": "#7fe3ff"
+   },
+   "tags": [
+    "christmas obby",
+    "obby",
+    "escape obby",
+    "winter",
+    "parkour",
+    "blocky game",
+    "kids games",
+    "christmas game",
+    "TinyBlockWorld"
+   ],
+   "description": "Tiny has to escape a frozen Christmas obby: icy beams, melting tiles, a glass bridge over freezing water and candy-cane spinners!\n\nWhich stage would you get stuck on?\n\n{CHAPTERS}\n\nNew obby videos every day on TinyBlockWorld!\n\n#christmas #obby #parkour",
+   "publishAt": "2026-12-08T19:00:00"
+  }
+ ]
+}
